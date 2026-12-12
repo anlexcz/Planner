@@ -63,3 +63,25 @@ header .brand{font-size:34px}header .build{font-size:10px}header>.muted{font-siz
 
 /* v1.3 map interaction */
 .maplibregl-marker.pubpin{z-index:30!important}.maplibregl-marker.stationpin{z-index:20!important}.stationpin{width:21px;height:21px;position:absolute}.stationpin:after{content:'';position:absolute;inset:-9px;border-radius:50%}.mapsheet{will-change:height,transform}.mapsheet:not(.expanded) .railhead{min-height:64px}.mapsheet:not(.expanded) .stationcard{padding:14px 16px 18px}.mapsheet:not(.expanded) .walkcard summary{padding:14px}.mapsheet:not(.expanded) .railcard{padding-bottom:8px}#sheethandle{height:28px;min-height:28px}#sheetbody{height:calc(100% - 28px)}
+
+/* Shared walking card accent and expansion */
+.walkcard{--accent:#808080}
+.walkcard .linebadge{background:#808080;color:#fff;border-color:#808080}
+.walkcard summary:after,.walkcard[open] summary:after{content:none}
+.walkcard .stationpair:before{border-left-color:#808080;background:none}
+.walkcard .stationpair>div:before{border-color:#808080}
+
+/* December 30 vehicle proportions */
+.railimage img[src="841-duk.webp"],.level0 .railimage img[src="841-duk.webp"]{height:35px}
+.railimage img[src="arriva_845.webp"],.level0 .railimage img[src="arriva_845.webp"]{height:37px}
+.railimage img[src="comfortjet.webp"],.level0 .railimage img[src="comfortjet.webp"]{height:39px}
+.railimage img[src="motorak_moldava.png"],.level0 .railimage img[src="motorak_moldava.png"]{height:32px}
+.railimage img[src="r920.webp"],.level0 .railimage img[src="r920.webp"]{height:46px}
+.railimage img[src="rj_duk_panter.webp"],.level0 .railimage img[src="rj_duk_panter.webp"]{height:44px}
+.railimage img[src="trilex_desiro.webp"],.level0 .railimage img[src="trilex_desiro.webp"]{height:35px}
+.railmetrics.railfacts{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0 16px;font-size:14px}.railfactsleft,.railfactsright{display:flex;flex-direction:column;gap:4px}.railfactsleft{flex-shrink:0}.railfactsleft span{display:flex;align-items:center;gap:7px}.railfactsleft svg{color:var(--muted);flex-shrink:0}.railfactsright{text-align:right;min-width:0}.railfactsright b{font-weight:600;overflow-wrap:anywhere}.railfactsright small{font-size:12px;color:var(--muted);font-weight:400}.railimage img[src="setra_s418le.webp"]{height:34px}
+
+/* Compact single-line service facts */
+.railmetrics.railfacts{flex-wrap:wrap;gap:6px 12px}.railfactsleft,.railfactsright{flex-direction:row;align-items:center;gap:8px}.railfactsright{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}.railfactsright small::before{content:'·';margin-right:8px}.railfactsright b{font-size:13px}.railfactsleft span{white-space:nowrap}.railfactsright small{font-size:13px}
+
+.maplibregl-marker:has(.stationpin){z-index:2}.maplibregl-marker:has(.pubpin){z-index:3}
